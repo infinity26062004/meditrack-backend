@@ -48,5 +48,15 @@
         "weight": 75,
         "bmi": 31.22,
         "verdict": "Obese"
+    },
+    "P006": {
+        "name": "Priya",
+        "city": "Nagpur",
+        "age": 21,
+        "gender": "female",
+        "height": 147.0,
+        "weight": 68.0,
+        "bmi": 0.0,
+        "verdict": "Underweight"
     }
 }
